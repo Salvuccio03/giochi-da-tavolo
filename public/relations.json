@@ -192,7 +192,7 @@
     "conditions": "",
     "combinedPlayers": {
       "min": 1,
-      "max": 8
+      "max": 5
     },
     "requiredProductIds": [
       "alpaca"
