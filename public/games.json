@@ -899,10 +899,7 @@
     "name": "La vendetta della lupa mannara",
     "type": "expansion",
     "demo": false,
-    "players": {
-      "min": 4,
-      "max": 31
-    },
+    "players": null,
     "image": "images/la-vendetta-della-lupa-mannara.jpg",
     "description": null,
     "manuals": [],
@@ -965,5 +962,17 @@
       "page": "https://www.uplay.it/it/gioco-da-tavolo-vud---mondi-paralleli.html",
       "url": "https://www.uplay.it/storage/432809/conversions/vudu-mondi-paralleli-foto.webp"
     }
+  },
+  {
+    "id": "alpaca-expansion-pack-3",
+    "name": "alpaca expansion pack 3",
+    "type": "expansion",
+    "demo": false,
+    "description": null,
+    "image": "https://imgs.search.brave.com/FcKusO_9h4csCYdneqM05iVzxpBQNYjLPMgTbHdwsOY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZHVuZ2VvbmRpY2Uu/aXQvODgxODctaG9t/ZV9kZWZhdWx0L2Fs/cGFjYS1leHBhbnNp/b24tcGFjay0zLmpw/Zw",
+    "players": null,
+    "manuals": [],
+    "playersSource": "Inserito dal proprietario nel gestore locale.",
+    "playerConfigurations": []
   }
 ]

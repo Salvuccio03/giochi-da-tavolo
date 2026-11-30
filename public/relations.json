@@ -177,8 +177,25 @@
     "from": "la-vendetta-della-lupa-mannara",
     "to": "lupus-in-tabula",
     "source": "Lista espansioni fornita dal proprietario.",
-    "combinedPlayers": null,
-    "conditions": "Intervallo indicato dal proprietario: 4–31 / 35. Limite massimo da chiarire.",
+    "combinedPlayers": {
+      "min": 4,
+      "max": 29
+    },
+    "conditions": "possibile arrivare anche a 35",
     "requiredProductIds": []
+  },
+  {
+    "id": "fffb0a37-7615-4de2-8a1e-494ce51ffce6",
+    "from": "alpaca-expansion-pack-3",
+    "type": "expansion_for",
+    "to": "alpaca",
+    "conditions": "",
+    "combinedPlayers": {
+      "min": 1,
+      "max": 8
+    },
+    "requiredProductIds": [
+      "alpaca"
+    ]
   }
 ]
