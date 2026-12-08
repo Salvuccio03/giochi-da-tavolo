@@ -974,5 +974,20 @@
     "manuals": [],
     "playersSource": "Inserito dal proprietario nel gestore locale.",
     "playerConfigurations": []
+  },
+  {
+    "id": "nome-in-codice",
+    "name": "nome in codice",
+    "type": "standalone",
+    "demo": false,
+    "description": null,
+    "image": "https://imgs.search.brave.com/Pc5xbMNA4szy9OSbKV_6QmvyzpfQKO3AV4QCTZCO7r0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kMm52/bGM0aHd0d2J6My5j/bG91ZGZyb250Lm5l/dC9tZWRpYS9jYWNo/ZS82Yy9mYy82Y2Zj/NmQzNmM5NWNmYzhh/NDM2OWE1NDA2YWIw/NDE2YS5qcGc_Zm9y/bWF0PWF1dG8md2lk/dGg9MTIwMCZxdWFs/aXR5PTc1",
+    "players": {
+      "min": 4,
+      "max": 8
+    },
+    "manuals": [],
+    "playersSource": "Inserito dal proprietario nel gestore locale.",
+    "playerConfigurations": []
   }
 ]
