@@ -383,7 +383,7 @@
       "max": 6
     },
     "playersSource": "Lista fornita dal proprietario; edizione e dati ufficiali non verificati.",
-    "image": "https://imgs.search.brave.com/nn9_NN9EpNqORpto_sW7IoD1kWJSXScwQKA__NS25hg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9naW9j/aGlzdWxub3N0cm90/YXZvbG8ud29yZHBy/ZXNzLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAxMC8wMy9j/MGU1YS1pbWFnZTEu/anBnP3c9Mjgx",
+    "image": "images/d308e4bb-4529-4919-a21e-14f9364b79f5.webp",
     "description": null,
     "manuals": [],
     "playerConfigurations": []
@@ -977,7 +977,7 @@
   },
   {
     "id": "nome-in-codice",
-    "name": "nome in codice",
+    "name": "Nome in codice",
     "type": "standalone",
     "demo": false,
     "description": null,
@@ -985,6 +985,21 @@
     "players": {
       "min": 4,
       "max": 8
+    },
+    "manuals": [],
+    "playersSource": "Inserito dal proprietario nel gestore locale.",
+    "playerConfigurations": []
+  },
+  {
+    "id": "licantropo",
+    "name": "Licantropo",
+    "type": "standalone",
+    "demo": false,
+    "description": "una versione di lupus in tabula super veloce tutto si svolge in una sola notte",
+    "image": "https://imgs.search.brave.com/WHUKXPOHDzM1UEfsAHVqWUquFOKqi6GSMghgWX0lpvA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bWVlcGxlLml0L3Vw/bG9hZC82MDFfNjAx/L2xpY2FudHJvcG8t/bHVuYS1waWVuYS5q/cGc",
+    "players": {
+      "min": 3,
+      "max": 10
     },
     "manuals": [],
     "playersSource": "Inserito dal proprietario nel gestore locale.",
