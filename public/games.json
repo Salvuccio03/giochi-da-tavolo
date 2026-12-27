@@ -971,7 +971,12 @@
     "description": null,
     "image": "https://imgs.search.brave.com/FcKusO_9h4csCYdneqM05iVzxpBQNYjLPMgTbHdwsOY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZHVuZ2VvbmRpY2Uu/aXQvODgxODctaG9t/ZV9kZWZhdWx0L2Fs/cGFjYS1leHBhbnNp/b24tcGFjay0zLmpw/Zw",
     "players": null,
-    "manuals": [],
+    "manuals": [
+      {
+        "label": "Regolamento",
+        "url": "manuals/739ff966-bbb1-4060-bf98-fe7b228d9b0a.pdf"
+      }
+    ],
     "playersSource": "Inserito dal proprietario nel gestore locale.",
     "playerConfigurations": []
   },

@@ -172,18 +172,6 @@
     "requiredProductIds": []
   },
   {
-    "id": "fffb0a37-7615-4de2-8a1e-494ce51ffce6",
-    "from": "alpaca-expansion-pack-3",
-    "type": "expansion_for",
-    "to": "alpaca",
-    "conditions": "",
-    "combinedPlayers": {
-      "min": 1,
-      "max": 5
-    },
-    "requiredProductIds": []
-  },
-  {
     "id": "la-vendetta-della-lupa-mannara-for-lupus-in-tabula",
     "type": "expansion_for",
     "from": "la-vendetta-della-lupa-mannara",
@@ -194,6 +182,18 @@
       "max": 31
     },
     "conditions": "possibile arrivare anche a 35",
+    "requiredProductIds": []
+  },
+  {
+    "id": "fffb0a37-7615-4de2-8a1e-494ce51ffce6",
+    "from": "alpaca-expansion-pack-3",
+    "type": "expansion_for",
+    "to": "alpaca",
+    "conditions": "",
+    "combinedPlayers": {
+      "min": 1,
+      "max": 5
+    },
     "requiredProductIds": []
   }
 ]
