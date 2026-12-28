@@ -185,6 +185,33 @@
     "requiredProductIds": []
   },
   {
+    "id": "f3176b98-e80c-4404-a331-072941928921",
+    "from": "alpaca-expansion-pack-4",
+    "type": "expansion_for",
+    "to": "alpaca",
+    "conditions": "",
+    "combinedPlayers": null,
+    "requiredProductIds": []
+  },
+  {
+    "id": "26042fd1-9921-4b95-9e89-488c66cacc3e",
+    "from": "alpaca-expansion-pack-2",
+    "type": "expansion_for",
+    "to": "alpaca",
+    "conditions": "",
+    "combinedPlayers": null,
+    "requiredProductIds": []
+  },
+  {
+    "id": "8a0e4753-001f-4752-88bf-03882ee379cb",
+    "from": "alpaca-expansion-pack-1",
+    "type": "expansion_for",
+    "to": "alpaca",
+    "conditions": "",
+    "combinedPlayers": null,
+    "requiredProductIds": []
+  },
+  {
     "id": "fffb0a37-7615-4de2-8a1e-494ce51ffce6",
     "from": "alpaca-expansion-pack-3",
     "type": "expansion_for",

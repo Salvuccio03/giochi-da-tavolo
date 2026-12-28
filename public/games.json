@@ -1009,5 +1009,56 @@
     "manuals": [],
     "playersSource": "Inserito dal proprietario nel gestore locale.",
     "playerConfigurations": []
+  },
+  {
+    "id": "alpaca-expansion-pack-1",
+    "name": "alpaca expansion pack 1",
+    "type": "expansion",
+    "demo": false,
+    "description": null,
+    "image": "images/f27de1ed-30be-40bd-ae31-c14b7982fe3a.webp",
+    "players": null,
+    "manuals": [
+      {
+        "label": "Alpaca pack 1",
+        "url": "manuals/edc1b804-303c-46da-98ae-beb15b3cf1bb.pdf"
+      }
+    ],
+    "playersSource": "Inserito dal proprietario nel gestore locale.",
+    "playerConfigurations": []
+  },
+  {
+    "id": "alpaca-expansion-pack-2",
+    "name": "alpaca expansion pack 2",
+    "type": "expansion",
+    "demo": false,
+    "description": null,
+    "image": "images/39ce4ae9-e42e-45d8-a620-a91b75743601.webp",
+    "players": null,
+    "manuals": [
+      {
+        "label": "Alpaca pack 2",
+        "url": "manuals/193d241e-e55c-460d-b2ab-6994e37b3119.pdf"
+      }
+    ],
+    "playersSource": "Inserito dal proprietario nel gestore locale.",
+    "playerConfigurations": []
+  },
+  {
+    "id": "alpaca-expansion-pack-4",
+    "name": "alpaca expansion pack 4",
+    "type": "expansion",
+    "demo": false,
+    "description": null,
+    "image": "images/199a26da-407b-4f33-a982-9b5e8c8d8226.png",
+    "players": null,
+    "manuals": [
+      {
+        "label": "Alpaca pack 4",
+        "url": "manuals/fb6fdcfc-ce2f-471e-be22-34e0d1b27cd8.pdf"
+      }
+    ],
+    "playersSource": "Inserito dal proprietario nel gestore locale.",
+    "playerConfigurations": []
   }
 ]
